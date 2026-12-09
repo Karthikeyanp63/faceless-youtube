@@ -1,0 +1,23 @@
+{
+  "format": "landscape",
+  "narration_audio": "audio/narration-en.mp3",
+  "output": "renders/kap-stories-en.mp4",
+  "scenes": [
+    {
+      "image": "images/scene-01.png",
+      "duration_seconds": 8
+    },
+    {
+      "image": "images/scene-02.png",
+      "duration_seconds": 9
+    }
+  ],
+  "subtitles": [
+    { "language": "eng", "path": "subtitles/en.srt" },
+    { "language": "tam", "path": "subtitles/ta.srt" },
+    { "language": "hin", "path": "subtitles/hi.srt" },
+    { "language": "tel", "path": "subtitles/te.srt" },
+    { "language": "mal", "path": "subtitles/ml.srt" },
+    { "language": "kan", "path": "subtitles/kn.srt" }
+  ]
+}
