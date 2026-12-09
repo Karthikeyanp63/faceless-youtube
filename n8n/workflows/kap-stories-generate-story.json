@@ -1,0 +1,61 @@
+{
+  "name": "Kap Stories - Generate Story Draft",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "kap-stories-generate-story",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "kap-story-webhook",
+      "name": "Receive Story Brief",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://api:8000/stories/generate",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ { theme: $json.body.theme, age_range: $json.body.age_range || \"5-8 years\", learning_goal: $json.body.learning_goal, duration_minutes: $json.body.duration_minutes || 5 } }}",
+        "options": {
+          "timeout": 150000
+        }
+      },
+      "id": "kap-generate-story-api",
+      "name": "Generate Bilingual Story Pack",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        540,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Receive Story Brief": {
+      "main": [
+        [
+          {
+            "node": "Generate Bilingual Story Pack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata"
+  },
+  "versionId": "1"
+}
