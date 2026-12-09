@@ -13,16 +13,31 @@ localization:
   strategy: "separate_language_versions"
   preserve_story_meaning: true
   adapt_idioms_for_native_speakers: true
+  narration_languages:
+    - code: "en"
+      name: "English"
+    - code: "ta"
+      name: "Tamil"
   subtitle_tracks:
     enabled: true
-    required:
-      - "en"
-      - "ta"
-    additional_languages: []
+    languages:
+      - code: "en"
+        name: "English"
+      - code: "ta"
+        name: "Tamil"
+      - code: "hi"
+        name: "Hindi"
+      - code: "te"
+        name: "Telugu"
+      - code: "ml"
+        name: "Malayalam"
+      - code: "kn"
+        name: "Kannada"
     formats:
       - "srt"
       - "vtt"
-    review_required: true
+    human_language_review_required: true
+    timing_review_required: true
 
 publishing:
   approval_required: true
