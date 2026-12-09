@@ -2,6 +2,8 @@
 
 An AI-assisted production and publishing platform for the **Kap Stories** YouTube channel.
 
+**Content languages: English and Tamil.** The workflow will create localized versions of each approved story, preserving the plot, character identities, and learning objective while adapting wording naturally for each language.
+
 The first release is approval-first: AI-generated scripts, visuals, audio, and metadata must be reviewed before anything is published.
 
 ## Initial architecture
@@ -17,8 +19,8 @@ The first release is approval-first: AI-generated scripts, visuals, audio, and m
 
 ```text
 backend/             Python API
-content/             Content planning conventions
-docs/                Architecture and safety notes
+content/             Content planning conventions and episode briefs
+docs/                Architecture, bilingual workflow, and safety notes
 docker-compose.yml   Local/server service definition
 .env.example         Configuration template (no real credentials)
 ```
@@ -37,11 +39,11 @@ Keep n8n and PostgreSQL private; do not expose them directly to the public inter
 
 - Keep human approval enabled before publishing.
 - Create original, age-appropriate stories with meaningful entertainment or educational value.
-- Review every video, thumbnail, title, description, voice track, and caption.
+- Review every language version, video, thumbnail, title, description, voice track, and caption.
 - Correctly declare the audience setting in YouTube Studio, including Made for Kids when applicable.
 - Avoid repetitive, low-quality, template-spun mass production.
 - Add retries, monitoring, and alerts. External service outages can delay releases.
 
 ## Current status
 
-Initial scaffold. AI provider integrations, n8n workflows, video rendering, YouTube OAuth, and upload scheduling are not configured yet.
+Initial scaffold with bilingual English/Tamil channel settings. AI provider integrations, n8n workflows, video rendering, YouTube OAuth, and upload scheduling are not configured yet.
