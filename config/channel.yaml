@@ -1,0 +1,36 @@
+channel:
+  name: "Kap Stories"
+  content_type: "children_stories"
+  primary_languages:
+    - code: "en"
+      name: "English"
+      narration: true
+    - code: "ta"
+      name: "Tamil"
+      narration: true
+
+localization:
+  strategy: "separate_language_versions"
+  preserve_story_meaning: true
+  adapt_idioms_for_native_speakers: true
+  subtitle_tracks:
+    enabled: true
+    required:
+      - "en"
+      - "ta"
+    additional_languages: []
+    formats:
+      - "srt"
+      - "vtt"
+    review_required: true
+
+publishing:
+  approval_required: true
+  auto_publish: false
+  audience_review_required: true
+  default_timezone: "Asia/Kolkata"
+
+production_targets:
+  long_videos_per_week: 3
+  shorts_per_week: 4
+  note: "Targets are planning goals, not a guarantee of output or publishing time."
