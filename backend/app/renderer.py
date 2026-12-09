@@ -58,7 +58,7 @@ def render(manifest_path: Path) -> Path:
             vf = (
                 f"scale={width}:{height}:force_original_aspect_ratio=increase,"
                 f"crop={width}:{height},"
-                f"zoompan=z='min(zoom+0.0005,1.08)':d={frames}:"
+                f"zoompan=z='min(zoom+0.0005,1.08)':d=1:"
                 f"s={width}x{height}:fps={fps},format=yuv420p"
             )
             run([
